@@ -1,0 +1,31 @@
+:root{
+  --primary: #007bff;
+  --muted: #888;
+}
+
+*{box-sizing: border-box}
+body{margin:0;font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+
+.container{
+  max-width:600px;
+  margin:40px auto;
+  padding:0 16px;
+}
+
+header h1{ text-align:center; margin-bottom:16px; }
+
+.input-row{ display:flex; gap:8px; margin-bottom:12px; }
+.input-row input{ flex:1; padding:8px; font-size:16px; border:1px solid #ccc; border-radius:4px; }
+.input-row button{ padding:8px 12px; font-size:16px; border:none; background:var(--primary); color:#fff; border-radius:4px; cursor:pointer; }
+.input-row button:hover{ background:#0069d9 }
+
+.filters{ display:flex; gap:8px; justify-content:center; margin-bottom:12px }
+.filters button{ padding:6px 10px; border:1px solid #ccc; background:#fff; border-radius:4px; cursor:pointer }
+.filters button.active{ background:var(--primary); color:#fff; border-color:var(--primary) }
+
+.task-list{ list-style:none; padding:0; margin:0 0 16px 0 }
+.task-list li{ padding:8px 12px; border-bottom:1px solid #eee; cursor:pointer }
+.task-list li.completed{ text-decoration:line-through; color:var(--muted); opacity:0.9 }
+.task-list li.empty{ color:#666; text-align:center; padding:12px; cursor:default }
+
+footer{ text-align:center; color:#333; padding:8px 0; border-top:1px solid #f0f0f0 }

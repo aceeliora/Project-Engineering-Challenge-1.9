@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager",
+  "description": "A simple and clean single-page task manager application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
